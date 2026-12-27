@@ -4,6 +4,7 @@ defaultTargets = ["Descartes"]
 
 [[lean_lib]]
 name = "Descartes"
+allowNonModules = true
 
 [[require]]
 name = "mathlib"
