@@ -1,0 +1,7 @@
+Lean sources: 33
+Module replays: 30 successful
+Audited declarations: 153
+Dependencies outside the standard three: 0
+Forbidden source tokens: 0
+Build errors: 0
+Build warnings: 0

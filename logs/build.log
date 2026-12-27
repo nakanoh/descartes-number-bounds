@@ -1,0 +1,5 @@
+✔ [58/64] Built Descartes.Results (1.8s)
+✔ [60/64] Built Descartes.Main (1.8s)
+✔ [62/64] Built Descartes (1.9s)
+Build completed successfully (64 jobs).
+wall_seconds=5.591 maxrss_kib=2490700 exit=0

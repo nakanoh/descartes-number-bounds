@@ -1,0 +1,160 @@
+'Descartes.sig_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Descartes.sig_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Descartes.sig_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Descartes.le_sig' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Descartes.sig_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Descartes.Search.viable_true' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Descartes.Search.sieve_true' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Descartes.Search.branches_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Descartes.Search.certificate12' depends on axioms: [propext, Quot.sound]
+'Descartes.Search.certificate14' depends on axioms: [propext, Quot.sound]
+'Descartes.Search.certificate16' depends on axioms: [propext, Quot.sound]
+'Descartes.Search.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Descartes.Search.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Descartes.density_nat_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Descartes.density_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Descartes.density_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Descartes.density_bound_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Descartes.density_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DescartesNumber.example_data' depends on axioms: [propext]
+'DescartesNumber.example_sigma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DescartesNumber.example_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DescartesNumber.isDescartesNumber_descartesExample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Descartes.lowerEnd_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Descartes.Eqn.interval_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Descartes.Eqn.last_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Descartes.Eqn.prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Descartes.Eqn.last_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Descartes.Eqn.last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Descartes.Eqn.last_options' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Descartes.Eqn.last_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Descartes.Eqn.odd_candidate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Descartes.unique_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Descartes.non_example_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DescartesNumber.descartes_non_example_factor_gt_ten_pow_fourteen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DescartesNumber.descartes_non_example_factor_gt_ten_pow_sixteen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DescartesNumber.descartes_number_unique_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Descartes.sig_pow_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Descartes.odd_sig_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Descartes.square_of_odd_sig' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Descartes.Eqn.defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Descartes.Eqn.odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Descartes.Eqn.odd_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Descartes.Eqn.dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Descartes.nine_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Descartes.Eqn.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Descartes.required_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Descartes.outside_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Descartes.required_outside_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Descartes.le_room' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Descartes.two_primes_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Descartes.bernoulli_integral' depends on axioms: [propext, Quot.sound]
+'Descartes.ratio_ge_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Descartes.ratio_ge_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Descartes.ratio_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Descartes.bernoulli_prune' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Descartes.bernoulli_prune_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Descartes.prime_sig_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Descartes.quadratic_prune' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Descartes.Eqn.prefix_rat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Descartes.Eqn.last_prime_rat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Descartes.Eqn.ratio_rat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Descartes.bernoulli_rat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Descartes.unique_through_12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Descartes.unique_through_14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Descartes.unique_through_16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DescartesNumber.descartes_non_example_factor_gt_ten_pow_twelve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Descartes.Search.geom_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Descartes.Search.powers_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Descartes.Search.factors_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Descartes.Search.last_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Descartes.Search.piece16_41' does not depend on any axioms
+'Descartes.Search.piece16_44' does not depend on any axioms
+'Descartes.Search.piece16_46' does not depend on any axioms
+'Descartes.Search.piece16_53' does not depend on any axioms
+'Descartes.Search.piece16_66' does not depend on any axioms
+'Descartes.Search.piece16_68' does not depend on any axioms
+'Descartes.Search.piece16_0' does not depend on any axioms
+'Descartes.Search.piece16_1' does not depend on any axioms
+'Descartes.Search.piece16_2' does not depend on any axioms
+'Descartes.Search.piece16_3' does not depend on any axioms
+'Descartes.Search.piece16_4' does not depend on any axioms
+'Descartes.Search.piece16_5' does not depend on any axioms
+'Descartes.Search.piece16_6' does not depend on any axioms
+'Descartes.Search.piece16_7' does not depend on any axioms
+'Descartes.Search.piece16_8' does not depend on any axioms
+'Descartes.Search.piece16_9' does not depend on any axioms
+'Descartes.Search.piece16_10' does not depend on any axioms
+'Descartes.Search.piece16_11' does not depend on any axioms
+'Descartes.Search.piece16_12' does not depend on any axioms
+'Descartes.Search.piece16_13' does not depend on any axioms
+'Descartes.Search.piece16_14' does not depend on any axioms
+'Descartes.Search.piece16_15' does not depend on any axioms
+'Descartes.Search.piece16_16' does not depend on any axioms
+'Descartes.Search.piece16_17' does not depend on any axioms
+'Descartes.Search.piece16_18' does not depend on any axioms
+'Descartes.Search.piece16_19' does not depend on any axioms
+'Descartes.Search.piece16_20' does not depend on any axioms
+'Descartes.Search.piece16_21' does not depend on any axioms
+'Descartes.Search.piece16_22' does not depend on any axioms
+'Descartes.Search.piece16_23' does not depend on any axioms
+'Descartes.Search.piece16_24' does not depend on any axioms
+'Descartes.Search.piece16_25' does not depend on any axioms
+'Descartes.Search.piece16_26' does not depend on any axioms
+'Descartes.Search.piece16_27' does not depend on any axioms
+'Descartes.Search.piece16_28' does not depend on any axioms
+'Descartes.Search.piece16_29' does not depend on any axioms
+'Descartes.Search.piece16_30' does not depend on any axioms
+'Descartes.Search.piece16_31' does not depend on any axioms
+'Descartes.Search.piece16_32' does not depend on any axioms
+'Descartes.Search.piece16_33' does not depend on any axioms
+'Descartes.Search.piece16_34' does not depend on any axioms
+'Descartes.Search.piece16_35' does not depend on any axioms
+'Descartes.Search.piece16_36' does not depend on any axioms
+'Descartes.Search.piece16_37' does not depend on any axioms
+'Descartes.Search.piece16_38' does not depend on any axioms
+'Descartes.Search.piece16_39' does not depend on any axioms
+'Descartes.Search.piece16_40' does not depend on any axioms
+'Descartes.Search.piece16_42' does not depend on any axioms
+'Descartes.Search.piece16_43' does not depend on any axioms
+'Descartes.Search.piece16_45' does not depend on any axioms
+'Descartes.Search.piece16_47' does not depend on any axioms
+'Descartes.Search.piece16_48' does not depend on any axioms
+'Descartes.Search.piece16_49' does not depend on any axioms
+'Descartes.Search.piece16_50' does not depend on any axioms
+'Descartes.Search.piece16_51' does not depend on any axioms
+'Descartes.Search.piece16_52' does not depend on any axioms
+'Descartes.Search.piece16_54' does not depend on any axioms
+'Descartes.Search.piece16_55' does not depend on any axioms
+'Descartes.Search.piece16_56' does not depend on any axioms
+'Descartes.Search.piece16_57' does not depend on any axioms
+'Descartes.Search.piece16_58' does not depend on any axioms
+'Descartes.Search.piece16_59' does not depend on any axioms
+'Descartes.Search.piece16_60' does not depend on any axioms
+'Descartes.Search.piece16_61' does not depend on any axioms
+'Descartes.Search.piece16_62' does not depend on any axioms
+'Descartes.Search.piece16_63' does not depend on any axioms
+'Descartes.Search.piece16_64' does not depend on any axioms
+'Descartes.Search.piece16_65' does not depend on any axioms
+'Descartes.Search.piece16_67' does not depend on any axioms
+'Descartes.Search.piece16_69' does not depend on any axioms
+'Descartes.Search.piece16_70' does not depend on any axioms
+'Descartes.Search.piece16_71' does not depend on any axioms
+'Descartes.Search.piece16_72' does not depend on any axioms
+'Descartes.Search.piece16_73' does not depend on any axioms
+'Descartes.Search.piece16_74' does not depend on any axioms
+'Descartes.Search.piece16_75' does not depend on any axioms
+'Descartes.Search.piece16_76' does not depend on any axioms
+'Descartes.Search.piece16_77' does not depend on any axioms
+'Descartes.Search.piece16_78' does not depend on any axioms
+'Descartes.Search.piece16_79' does not depend on any axioms
+'Descartes.Search.piece16_80' does not depend on any axioms
+'Descartes.Search.piece16_81' does not depend on any axioms
+'Descartes.Search.piece16_82' does not depend on any axioms
+wall_seconds=2.557 maxrss_kib=2461984 exit=0

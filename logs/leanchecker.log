@@ -1,0 +1,60 @@
+replaying Descartes.Algorithm
+wall_seconds=0.504 maxrss_kib=451032 exit=0
+replaying Descartes.Base
+wall_seconds=3.185 maxrss_kib=1690192 exit=0
+replaying Descartes.Branches
+wall_seconds=1.720 maxrss_kib=1699312 exit=0
+replaying Descartes.Certificate12
+wall_seconds=7.955 maxrss_kib=983400 exit=0
+replaying Descartes.Certificate14
+wall_seconds=60.678 maxrss_kib=916228 exit=0
+replaying Descartes.Certificate16
+wall_seconds=0.511 maxrss_kib=457400 exit=0
+replaying Descartes.CertifiedSearch
+wall_seconds=1.445 maxrss_kib=1700664 exit=0
+replaying Descartes.DensityBound
+wall_seconds=2.286 maxrss_kib=1695252 exit=0
+replaying Descartes.DensityLog
+wall_seconds=1.577 maxrss_kib=1701264 exit=0
+replaying Descartes.DensityReal
+wall_seconds=1.824 maxrss_kib=2227404 exit=0
+replaying Descartes.Example
+wall_seconds=1.146 maxrss_kib=1694248 exit=0
+replaying Descartes.Interval
+wall_seconds=1.691 maxrss_kib=1697096 exit=0
+replaying Descartes.LastPrimeLemma
+wall_seconds=1.852 maxrss_kib=1705576 exit=0
+replaying Descartes.Main
+wall_seconds=2.436 maxrss_kib=2159852 exit=0
+replaying Descartes.Necessity
+wall_seconds=1.313 maxrss_kib=1701404 exit=0
+replaying Descartes.Pruning
+wall_seconds=1.608 maxrss_kib=1701452 exit=0
+replaying Descartes.Ratios
+wall_seconds=2.155 maxrss_kib=1615564 exit=0
+replaying Descartes.Results
+wall_seconds=1.720 maxrss_kib=1630148 exit=0
+replaying Descartes.SearchLoops
+wall_seconds=1.598 maxrss_kib=1694328 exit=0
+replaying Descartes.Segments.Part00
+wall_seconds=129.201 maxrss_kib=1695120 exit=0
+replaying Descartes.Segments.Part01
+wall_seconds=87.416 maxrss_kib=1362136 exit=0
+replaying Descartes.Segments.Part02
+wall_seconds=85.620 maxrss_kib=1366420 exit=0
+replaying Descartes.Segments.Part03
+wall_seconds=92.337 maxrss_kib=1365108 exit=0
+replaying Descartes.Segments.Part04
+wall_seconds=61.082 maxrss_kib=1332988 exit=0
+replaying Descartes.Segments.Part05
+wall_seconds=58.571 maxrss_kib=1268592 exit=0
+replaying Descartes.Segments.Part06
+wall_seconds=62.814 maxrss_kib=1238968 exit=0
+replaying Descartes.Segments.Part07
+wall_seconds=52.546 maxrss_kib=1268348 exit=0
+replaying Descartes.Segments.Part08
+wall_seconds=48.041 maxrss_kib=1431048 exit=0
+replaying Descartes.Segments.Part09
+wall_seconds=64.366 maxrss_kib=1333168 exit=0
+replaying Descartes.Segments.Part10
+wall_seconds=23.342 maxrss_kib=1303712 exit=0

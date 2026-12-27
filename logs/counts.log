@@ -1,0 +1,4 @@
+T=1000000 single={ nodes := 731, last := 591, powers := 784 } cut=1 k=1 split={ nodes := 731, last := 591, powers := 784 }
+T=10000000 single={ nodes := 3130, last := 2281, powers := 2794 } cut=10000 k=17 split={ nodes := 13674, last := 2985, powers := 5402 }
+T=100000000 single={ nodes := 15007, last := 9563, powers := 10977 } cut=176400 k=83 split={ nodes := 252151, last := 18583, powers := 42711 }
+T=1000000000 single={ nodes := 78722, last := 44964, powers := 49139 } cut=1 k=1 split={ nodes := 78722, last := 44964, powers := 49139 }
