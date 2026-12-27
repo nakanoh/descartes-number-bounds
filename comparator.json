@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Descartes.Palomar.unique_bounded",
+    "Descartes.Palomar.density_bound_three",
+    "DescartesNumber.Palomar.descartes_non_example_factor_gt_ten_pow_sixteen",
+    "DescartesNumber.Palomar.descartes_number_unique_bounded"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

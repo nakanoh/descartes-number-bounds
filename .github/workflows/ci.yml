@@ -27,7 +27,7 @@ jobs:
       - name: Scan tracked Lean sources for forbidden tokens
         run: |
           set -euo pipefail
-          if git grep -nEw '(sorry|admit|native_decide|unsafe|axiom)' -- '*.lean'; then
+          if git grep -nEw '(sorry|admit|native_decide|unsafe|axiom)' -- '*.lean' ':!Challenge.lean'; then
             echo "::error::Forbidden token in Lean source"
             exit 1
           else
@@ -53,6 +53,7 @@ jobs:
           lake build --wfail Descartes.Certificate14
           lake build --wfail Descartes.Certificate16
           lake build --wfail
+          lake build Challenge
 
       - name: Audit all reported axiom dependencies
         run: |
