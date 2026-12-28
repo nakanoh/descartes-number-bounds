@@ -1,1 +1,3 @@
-import Descartes.Main
+module
+
+public import Descartes.Main

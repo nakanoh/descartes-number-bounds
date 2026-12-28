@@ -1,8 +1,12 @@
-import Descartes.CertifiedSearch
-import Descartes.Certificate12
-import Descartes.Certificate14
-import Descartes.Certificate16
-import Descartes.Example
+module
+
+public import Descartes.CertifiedSearch
+public import Descartes.Certificate12
+public import Descartes.Certificate14
+public import Descartes.Certificate16
+public import Descartes.Example
+
+public section
 
 /-!
 # The bounded result in the two conventions

@@ -1,5 +1,9 @@
-import Descartes.DensityBound
-import Mathlib.Algebra.Order.Field.Basic
+module
+
+public import Descartes.DensityBound
+public import Mathlib.Algebra.Order.Field.Basic
+
+public section
 
 namespace Descartes
 

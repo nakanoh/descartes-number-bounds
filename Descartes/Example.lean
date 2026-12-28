@@ -1,3 +1,5 @@
+module
+
 /-
 Copyright 2025, 2026 The Formal Conjectures Authors.
 Licensed under the Apache License, Version 2.0. See LICENSE.
@@ -5,7 +7,9 @@ Definitions adapted from FormalConjecturesForMathlib/Data/Nat/Prime/Composite.le
 and FormalConjectures/Wikipedia/DescartesNumber.lean. The proof below uses the
 local divisor-sum API.
 -/
-import Descartes.Base
+public import Descartes.Base
+
+@[expose] public section
 
 abbrev Nat.Composite (n : ℕ) : Prop := 1 < n ∧ ¬n.Prime
 

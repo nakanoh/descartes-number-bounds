@@ -1,4 +1,8 @@
-import Descartes.Base
+module
+
+public import Descartes.Base
+
+public section
 
 /-!
 The defect of a solution and its parity. No condition on the common divisors

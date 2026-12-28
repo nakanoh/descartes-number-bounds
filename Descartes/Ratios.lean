@@ -1,6 +1,10 @@
-import Descartes.Interval
-import Mathlib.Algebra.Order.Field.Basic
-import Mathlib.Algebra.Order.Field.Rat
+module
+
+public import Descartes.Interval
+public import Mathlib.Algebra.Order.Field.Basic
+public import Mathlib.Algebra.Order.Field.Rat
+
+@[expose] public section
 
 /-! The exact rational forms of the bounds used after clearing denominators. -/
 

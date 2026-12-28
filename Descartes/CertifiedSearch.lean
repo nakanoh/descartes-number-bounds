@@ -1,6 +1,11 @@
-import Descartes.Branches
-import Descartes.SearchLoops
-import Descartes.LastPrimeLemma
+module
+
+public import Descartes.Branches
+public import Descartes.SearchLoops
+public import Descartes.LastPrimeLemma
+import Mathlib.Algebra.Order.Ring.Abs
+
+public section
 
 /-!
 # Soundness of the finite verification

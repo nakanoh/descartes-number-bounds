@@ -1,7 +1,11 @@
-import Descartes.Results
-import Descartes.Ratios
-import Descartes.Interval
-import Descartes.DensityReal
+module
+
+public import Descartes.Results
+public import Descartes.Ratios
+public import Descartes.Interval
+public import Descartes.DensityReal
+
+public section
 
 /-! Finite uniqueness and its consequences. The unrestricted conjecture is open. -/
 

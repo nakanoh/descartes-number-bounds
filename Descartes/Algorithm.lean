@@ -1,3 +1,7 @@
+module
+
+@[expose] public section
+
 /-!
 A conservative, integer-only verifier. Fuel exhaustion returns false. Each loop is
 structural. Composite guesses may be checked as well as primes.

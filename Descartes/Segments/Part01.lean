@@ -1,4 +1,8 @@
-import Descartes.Segments.Part00
+module
+
+public import Descartes.Segments.Part00
+
+public section
 
 /-! Closed computations in disjoint residue classes, checked by kernel reduction. -/
 namespace Descartes.Search

@@ -1,4 +1,7 @@
+module
+
 import Descartes.Algorithm
+meta import Descartes.Algorithm
 
 /-! Diagnostics only. Count the unpartitioned tree and the repeated work of splitting it.
 One node means one invocation of check, including immediate exits.
@@ -54,7 +57,7 @@ def count (cut : Nat) : Nat → Nat → Nat → Nat → Nat → Nat → Counts
         eachPow p (R/p) (fun u => count cut n (M*u^2) (S*geom p u) (p+1) (R/u) k') 32 p)
         50000 L
 
-def main : IO Unit := do
+public def main : IO Unit := do
   for (T,cut,k) in [(1000000,1,1), (10000000,10000,17), (100000000,176400,83), (1000000000,1,1)] do
     let single := count cut 16 1 1 3 T 1
     let split := if k = 1 then single else count cut 16 1 1 3 T k

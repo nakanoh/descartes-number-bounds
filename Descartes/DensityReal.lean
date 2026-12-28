@@ -1,5 +1,9 @@
-import Descartes.DensityLog
-import Mathlib.Analysis.SpecialFunctions.Log.Basic
+module
+
+public import Descartes.DensityLog
+public import Mathlib.Analysis.SpecialFunctions.Log.Basic
+
+public section
 
 namespace Descartes
 

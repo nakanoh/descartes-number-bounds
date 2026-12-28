@@ -1,4 +1,8 @@
-import Descartes
+module
+
+public import Descartes
+
+public section
 
 namespace Descartes.Palomar
 

@@ -1,8 +1,12 @@
-import Mathlib.Data.Nat.Factorization.Induction
-import Mathlib.NumberTheory.ArithmeticFunction.Misc
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Ring
-import Mathlib.Tactic.NormNum.Prime
+module
+
+public import Mathlib.Data.Nat.Factorization.Induction
+public import Mathlib.NumberTheory.ArithmeticFunction.Misc
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Ring
+public import Mathlib.Tactic.NormNum.Prime
+
+@[expose] public section
 
 /-! Divisor sums and the equation with no coprimality restriction on the two factors. -/
 namespace Descartes

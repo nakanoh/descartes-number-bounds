@@ -1,4 +1,8 @@
-import Descartes.Base
+module
+
+public import Descartes.Base
+
+@[expose] public section
 
 /-!
 # Pruning a partial factorization

@@ -1,6 +1,10 @@
-import Descartes.Algorithm
-import Descartes.Necessity
-import Mathlib.Algebra.Ring.GeomSum
+module
+
+public import Descartes.Algorithm
+public import Descartes.Necessity
+public import Mathlib.Algebra.Ring.GeomSum
+
+public section
 
 /-!
 Correctness of the trial division and prime power loops. Neither loop needs

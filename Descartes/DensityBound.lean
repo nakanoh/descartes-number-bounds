@@ -1,8 +1,12 @@
-import Descartes.LastPrimeLemma
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
-import Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset
-import Mathlib.Data.Nat.Log
-import Mathlib.Order.Interval.Finset.Nat
+module
+
+public import Descartes.LastPrimeLemma
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+public import Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset
+public import Mathlib.Data.Nat.Log
+public import Mathlib.Order.Interval.Finset.Nat
+
+@[expose] public section
 
 /-!
 # Counting squares

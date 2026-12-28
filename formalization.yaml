@@ -1,0 +1,61 @@
+schema_version: "0.4"
+
+project:
+  name: "A finite lower bound for Descartes numbers and a counting bound for squares"
+  description: >-
+    Lean 4.36.0 and Mathlib v4.36.0 proofs of uniqueness for m at most 10^16
+    and a separate logarithmic counting bound with coefficient 3.
+    Unrestricted uniqueness remains open.
+  license: "Apache-2.0"
+  authors: ["Hirofumi Nakano"]
+  responsible_maintainers: ["Hirofumi Nakano"]
+
+classification:
+  arxiv: ["math.NT"]
+  msc2020: ["11A25"]
+
+sources:
+  - title: "A finite lower bound for Descartes numbers and a counting bound for squares"
+    authors: ["Hirofumi Nakano"]
+    type: "project README"
+    location: "https://github.com/nakanoh/descartes-number-bounds/blob/ba71d5617ac03927abcd9b6fd1298e5326e1afb7/README.md"
+    relationship: "formalizes"
+
+automation:
+  methods:
+    - method: "agent"
+      framework: "OpenAI Codex"
+      models: ["GPT-6"]
+
+review:
+  status: "AI-assisted module migration and local Lean kernel verification"
+
+verification:
+  scope: >-
+    Solution and its proof dependencies. The four placeholders in Challenge
+    serve only to compare theorem types.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+declarations:
+  - lean: "Descartes.Palomar.unique_bounded"
+    module: "Solution"
+    status: "proved"
+    note: "The only admissible pair with m at most 10^16 is (9018009, 22021)."
+  - lean: "Descartes.Palomar.density_bound_three"
+    module: "Solution"
+    status: "proved"
+    note: "The logarithmic counting bound for square factors has coefficient 3."
+  - lean: "DescartesNumber.Palomar.descartes_non_example_factor_gt_ten_pow_sixteen"
+    module: "Solution"
+    status: "proved"
+    note: "Any other Descartes number has ordinary factor m greater than 10^16."
+  - lean: "DescartesNumber.Palomar.descartes_number_unique_bounded"
+    module: "Solution"
+    status: "proved"
+    note: "Every Descartes number at most 9 times 10^16 equals 198585576189."
+
+acknowledgements: >-
+  The original definitions come from google-deepmind/formal-conjectures.
+  The proofs use Lean and Mathlib.

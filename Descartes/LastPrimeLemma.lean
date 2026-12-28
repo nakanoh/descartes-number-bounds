@@ -1,4 +1,8 @@
-import Descartes.Necessity
+module
+
+public import Descartes.Necessity
+
+public section
 
 /-!
 All ratios are expressed by cross multiplication with the strictly positive

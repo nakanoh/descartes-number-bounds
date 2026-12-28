@@ -1,5 +1,9 @@
-import Descartes.LastPrimeLemma
-import Descartes.Pruning
+module
+
+public import Descartes.LastPrimeLemma
+public import Descartes.Pruning
+
+@[expose] public section
 
 /-!
 # Interval bounds for an odd solution

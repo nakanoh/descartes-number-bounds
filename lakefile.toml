@@ -4,7 +4,6 @@ defaultTargets = ["Descartes", "Solution"]
 
 [[lean_lib]]
 name = "Descartes"
-allowNonModules = true
 
 [[require]]
 name = "mathlib"
@@ -17,4 +16,3 @@ name = "Solution"
 
 [[lean_lib]]
 name = "Challenge"
-allowNonModules = true

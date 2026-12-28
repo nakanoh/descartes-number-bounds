@@ -1,6 +1,10 @@
-import Descartes.Example
-import Descartes.DensityBound
-import Mathlib.Analysis.SpecialFunctions.Log.Basic
+module
+
+public import Descartes.Example
+public import Descartes.DensityBound
+public import Mathlib.Analysis.SpecialFunctions.Log.Basic
+
+public section
 
 namespace Descartes.Palomar
 

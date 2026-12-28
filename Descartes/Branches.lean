@@ -1,5 +1,9 @@
-import Descartes.Pruning
-import Descartes.Algorithm
+module
+
+public import Descartes.Pruning
+public import Descartes.Algorithm
+
+public section
 
 /-!
 # Completeness of the Bernoulli stopping rule
