@@ -1,4 +1,4 @@
-schema_version: "0.4"
+version: "v0.4"
 
 project:
   name: "A finite lower bound for Descartes numbers and a counting bound for squares"
